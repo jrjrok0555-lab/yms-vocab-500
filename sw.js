@@ -2,7 +2,7 @@
    · 앱 껍데기(HTML · manifest · 아이콘)만 캐시한다.
    · Apps Script API(script.google.com / script.googleusercontent.com) 요청은 절대 캐시하지 않는다(network-only).
    · 새 버전을 올릴 때는 CACHE_NAME 의 버전을 올린다 → 설치 즉시 skipWaiting + clients.claim. */
-const CACHE_NAME = 'yms-vocab-500-v1';
+const CACHE_NAME = 'yms-vocab-500-v2';
 const APP_SHELL = [
   './',
   './index.html',
