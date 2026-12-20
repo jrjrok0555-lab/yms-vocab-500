@@ -1,0 +1,27 @@
+{
+  "name": "윤명상 국어학원 모고 어휘 500",
+  "short_name": "모고 어휘 500",
+  "description": "윤명상 국어학원 모고 어휘 500 — 고1~고3 모의고사·독서·문학 필수 어휘 500 (10주 × 주 5세션 × 10문제)",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#265D66",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
