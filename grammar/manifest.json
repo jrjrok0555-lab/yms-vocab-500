@@ -1,0 +1,27 @@
+{
+  "name": "윤명상 국어학원 모고 문법 500",
+  "short_name": "모고 문법 500",
+  "description": "윤명상 국어학원 모고 문법 500 — 고1~고3 문법(음운·단어·문장·어문 규정·중세 국어) 500문항 (10주 × 주 5세션 × 10문제)",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "/yms-vocab-500/grammar/",
+  "start_url": "/yms-vocab-500/grammar/",
+  "scope": "/yms-vocab-500/grammar/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#265D66",
+  "icons": [
+    {
+      "src": "./icon-192.png?v=1",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png?v=1",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
